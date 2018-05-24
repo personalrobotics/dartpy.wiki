@@ -1,2 +1,3 @@
-[[Building from Source]]
-[[Bindings for Extension Libraries]]
+[[Home]]
+- [[Building from Source]]
+- [[Bindings for Extension Libraries]]
