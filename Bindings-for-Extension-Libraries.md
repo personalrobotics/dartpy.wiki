@@ -1,5 +1,3 @@
-## Bindings for Extension Libraries
-
 ### Template Member Functions
 
 DART uses template member functions to construct `Addon`, `BodyNode`, and
