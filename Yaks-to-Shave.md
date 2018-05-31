@@ -1,0 +1,11 @@
+* [chimera](https://github.com/personalrobotics/chimera)
+* [Boost.Numpy](https://github.com/personalrobotics/Boost.NumPy)
+* [Boost.Numpy_Eigen](https://github.com/personalrobotics/Boost.NumPy_Eigen)
+* Launchpad PPA
+  * [PPA repository](https://launchpad.net/~personalrobotics/+archive/ubuntu/ppa)
+  * [chimera project](https://launchpad.net/chimera-project)
+  * [chimera-debian project](https://launchpad.net/chimera-debian)
+  * [chimera build recipes](https://code.launchpad.net/~personalrobotics/chimera-project/+git/chimera/+recipes)
+  * [dartpy project](https://launchpad.net/dartpy)
+  * [dartpy-debian project](https://launchpad.net/dartpy-debian)
+  * [dartpy build recipes](https://code.launchpad.net/~personalrobotics/dartpy/+git/dartpy/+recipes)
